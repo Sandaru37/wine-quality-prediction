@@ -2,6 +2,8 @@
 
 Predicts red wine quality (3-8) from 11 chemical measurements using regression.
 
+Author: Sandaru, COHNDDS252F-012
+
 **Data:** UCI Wine Quality (red), 1,599 rows; 240 duplicates dropped, leaving 1,359.
 Source: Cortez et al., 2009.
 
